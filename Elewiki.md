@@ -1,1 +1,1 @@
-Elektroniikkakerhon wikin etusivu
+Elektroniikkakerhon wikin etusivu, jota kuka tahansaa voisi muokata.
