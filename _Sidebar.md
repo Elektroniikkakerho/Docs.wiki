@@ -15,6 +15,7 @@
   * [Liittimet](https://github.com/Elektroniikkakerho/Docs/wiki/Liittimet)
   * Kaapelit
   * [DEV Boardit](https://github.com/Elektroniikkakerho/Docs/wiki/Dev-boardit)
+  * [Työkalut](https://github.com/Elektroniikkakerho/Docs/wiki/Ty%C3%B6kalut)
 
 **Tilauslistat**
   * [Uusi tilaus](https://github.com/Elektroniikkakerho/Docs/wiki/Tilauslista)
