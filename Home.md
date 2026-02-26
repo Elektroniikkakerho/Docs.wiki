@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2260d2e6-3ea2-4d21-97bd-613d722c33dc" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/a4b3c22f-0353-45aa-a499-e00e4898a30b" />
 
 
 ## Inventaario
@@ -14,7 +14,7 @@ Jos tarvitset komponentteja elekerhoprojekteihisi, tänne voi esittää hankinta
 Ja täältä löytyy [toteutuneet tilaukset](https://github.com/Elektroniikkakerho/Docs/tree/master/tilauslistat)
 
 ## Projekteja
-[Löytyy elekerhon repoista](https://github.com/Elektroniikkakerho?tab=repositories&type=source)
+[Löytyy elekerhon repoista](https://github.com/Elektroniikkakerho?tab=repositories)
 
 ## FabLabin laitteet
 Oulun yliopiston Super FabLabin laitteiden lisätietot löytyy [tästä](https://www.oulu.fi/en/university/fab-lab-oulu)
