@@ -1,6 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/91ce1d56-9ebc-40c1-b3ab-8778680526b7" />
-
-
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/f0136832-c6e2-4f5a-858b-789215622aed" />
 
 ## Inventaario
 Sivupalkista löydät inventaario kohdan, johon on lajitelty kompponentti tyyppeihin, esim. [piirit](https://github.com/Elektroniikkakerho/Docs/wiki/Piirit) ja [dev boardit](https://github.com/Elektroniikkakerho/Docs/wiki/Dev-boardit).  
