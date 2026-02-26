@@ -1,10 +1,16 @@
 
 
 **Inventaario**
-  * [Piirit](https://github.com/Elektroniikkakerho/Docs/wiki/Piirit)
-  * Konkat
   * Vastukset
+  * Konkat
+  * Kelat
   * Diodit
+  * VRM
+  * [Piirit](https://github.com/Elektroniikkakerho/Docs/wiki/Piirit)
+  * Transistorit
+  * IO
+  * Kaapelit
+  * DEV Kittejä
 
 **Tilauslistat**
   * [Uusi tilaus](https://github.com/Elektroniikkakerho/Docs/wiki/Tilauslista)
