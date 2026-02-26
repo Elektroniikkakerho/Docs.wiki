@@ -1,4 +1,4 @@
-
+[**Home**](https://github.com/Elektroniikkakerho/Docs/wiki)
 
 **Inventaario**
   * Vastukset
