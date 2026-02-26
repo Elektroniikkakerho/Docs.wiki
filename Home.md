@@ -1,12 +1,18 @@
 # Sähköinsinöörikillan elektroniikkakerhon wiki
 
-**rikki** Oulun yliopiston Fab Labin wikialue: https://wiki.oulu.fi/display/FLOWS/Fab+Lab+Oulu+Wiki+Space
+Oulun yliopiston FabLabin [laitteista](https://www.oulu.fi/en/university/fab-lab-oulu)
 
-**rikki** Tiedot Fab Labin laitteista: https://wiki.oulu.fi/display/FLOWS/Machines+and+facilities
+## Inventaario
+Sivupalkista löydät inventaario kohdan, johon on lajitelty kompponentti tyyppeihin, esim. [piirit](https://github.com/Elektroniikkakerho/Docs/wiki/Piirit) ja [dev boardit](https://github.com/Elektroniikkakerho/Docs/wiki/Dev-boardit).  
+Sieltä löytyy mm. mikä osa ja paljonko niitä tällähetkellä on.
+
+Koska koko tämä repo on wiki, tarkoittaa se sitä, että voit muokata sivua painamalla edit nappia.  
+Eli jos olet otttanut tai palauttanut tavaroita, vähennä kappale määrää.
 
 ## Tilauslista
 Jos tarvitset komponentteja elekerhoprojekteihisi, tänne voi esittää hankinta toivomuksia: [Tilauslista](https://github.com/Elektroniikkakerho/Docs/wiki/Tilauslista)
+
+Ja täältä löytyy [toteutuneet tilaukset](https://github.com/Elektroniikkakerho/Docs/tree/master/tilauslistat)
+
 ## Projekteja
-### LED-haalarimerkki
-josta sähköteekkarin tunnistaa myös pimeässä
-https://github.com/Elektroniikkakerho/Led-merkki
+[Löytyy elekerhon repoista](https://github.com/Elektroniikkakerho?tab=repositories&type=source)
