@@ -9,6 +9,7 @@
     * [THT](https://github.com/Elektroniikkakerho/Docs/wiki/Konkat-THT)
   * Kelat
   * Diodit
+  * [Ledit](https://github.com/Elektroniikkakerho/Docs/wiki/LED)
   * VRM
   * [Piirit](https://github.com/Elektroniikkakerho/Docs/wiki/Piirit)
   * Transistorit
