@@ -2,13 +2,15 @@
 
 **Inventaario**
   * Vastukset
+    * [SMD](https://github.com/Elektroniikkakerho/Docs/wiki/Vastukset-SMD)
+    * [THT](https://github.com/Elektroniikkakerho/Docs/wiki/Vastukset-THT)
   * Konkat
   * Kelat
   * Diodit
   * VRM
   * [Piirit](https://github.com/Elektroniikkakerho/Docs/wiki/Piirit)
   * Transistorit
-  * IO
+  * [Liittimet](https://github.com/Elektroniikkakerho/Docs/wiki/Liittimet)
   * Kaapelit
   * [DEV Boardit](https://github.com/Elektroniikkakerho/Docs/wiki/Dev-boardit)
 
