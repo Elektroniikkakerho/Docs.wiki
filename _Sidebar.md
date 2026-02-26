@@ -1,1 +1,5 @@
-ASD
+Inventaario
+* Piirit
+* Konkat
+* Vastukset
+* Diodit
