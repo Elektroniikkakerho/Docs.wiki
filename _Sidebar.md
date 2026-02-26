@@ -10,7 +10,7 @@
   * Transistorit
   * IO
   * Kaapelit
-  * DEV Kittejä
+  * [DEV Boardit](https://github.com/Elektroniikkakerho/Docs/wiki/Dev-boardit)
 
 **Tilauslistat**
   * [Uusi tilaus](https://github.com/Elektroniikkakerho/Docs/wiki/Tilauslista)
