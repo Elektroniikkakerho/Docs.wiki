@@ -5,6 +5,8 @@
     * [SMD](https://github.com/Elektroniikkakerho/Docs/wiki/Vastukset-SMD)
     * [THT](https://github.com/Elektroniikkakerho/Docs/wiki/Vastukset-THT)
   * Konkat
+    * [SMD](https://github.com/Elektroniikkakerho/Docs/wiki/Konkat-SMD)
+    * [THT](https://github.com/Elektroniikkakerho/Docs/wiki/Konkat-THT)
   * Kelat
   * Diodit
   * VRM
