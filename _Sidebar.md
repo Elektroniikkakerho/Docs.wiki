@@ -1,5 +1,10 @@
 [**Home**](https://github.com/Elektroniikkakerho/Docs/wiki)
 
+**Tilauslistat**
+  * [Uusi tilaus](https://github.com/Elektroniikkakerho/Docs/wiki/Tilauslista)
+  * [Vanhat tilaukset](https://github.com/Elektroniikkakerho/Docs/tree/master/tilauslistat)
+
+
 **Inventaario**
   * Vastukset
     * [SMD](https://github.com/Elektroniikkakerho/Docs/wiki/Vastukset-SMD)
@@ -17,10 +22,6 @@
   * Kaapelit
   * [DEV Boardit](https://github.com/Elektroniikkakerho/Docs/wiki/Dev-boardit)
   * [Työkalut](https://github.com/Elektroniikkakerho/Docs/wiki/Ty%C3%B6kalut)
-
-**Tilauslistat**
-  * [Uusi tilaus](https://github.com/Elektroniikkakerho/Docs/wiki/Tilauslista)
-  * [Vanhat tilaukset](https://github.com/Elektroniikkakerho/Docs/tree/master/tilauslistat)
 
 **How to:**
 * [Jyrsitty PCB](https://github.com/Elektroniikkakerho/Docs/wiki/Jyrsitty-PCB)
