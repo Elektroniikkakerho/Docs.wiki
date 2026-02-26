@@ -1,4 +1,5 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/a4b3c22f-0353-45aa-a499-e00e4898a30b" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/91ce1d56-9ebc-40c1-b3ab-8778680526b7" />
+
 
 
 ## Inventaario
