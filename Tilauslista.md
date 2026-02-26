@@ -19,3 +19,14 @@ Pääset lisämään matskua tilauslistaan kun painat **edit** namiskasta.
 esim:  
 [SPU0410HR5H-PB](https://www.digikey.fi/product-detail/en/knowles/SPU0410HR5H-PB/423-1138-2-ND/2242378), 0 kpl, Petri Lukkarinen, Joku hieno esimerkkiprojekti
 ***
+
+***
+Kuumaliima (tarkennetaan ennen tilausta) x kpl, Artturi Väänänänen, Elekerhon yleisiin projekteihin ja LED-haalarimerkkien rakentamiseen
+LED 3mm CWhite (tarkennetaan), 1000 kpl, Artturi Väänänen, LED-haalarimerkkeihin ja Elekerhon yleisiin projekteihin
+LED 5mm CWhite (tarkennetaan), 1000 kpl, Artturi Väänänen, LED-haalarimerkkeihin ja Elekerhon yleisiin projekteihin
+Fluxia, x kpl (tarkennetaan), Artturi Väänänen, Elekerhon kolvaamista helpottamaan
+Liinoja, x kpl (tarkennetaan), Artturi Väänänen, Piirilevyjen ja pintojen siistiminen
+IPA isopropanoli (tarkennetaan), x kpl, Artturi Väänänen, Piirilevyjen ja pintojen siistiminen
+***
+Buck Converter (tarkennetaan), x kpl, Artturi Väänänen on behalf of Paul Aprotim, projektityö ja yleinen varastotuote
+***
