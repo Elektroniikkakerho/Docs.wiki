@@ -7,9 +7,13 @@ Tilauksessa pitää olla kyseisten komponenttien:
 * syy tilaukseen
 * tilaajan nimi/nimmari
 
-Jos kaikki komponentit liittyvät samaan projektiin, riittää että laitat tilauslistan loppuun mihin nämä komponentit menevät.
+Jos kaikki komponentit liittyvät samaan projektiin, riittää että laitat tilauskohdan loppuun mihin nämä komponentit menevät.
 
 Jokaisen henkilön tilaus erotetaan viivalla, jonka saa kirjoittamalla riville *** (kolme tähteä).
+
+Pääset lisämään matskua tilauslistaan kun painat **edit** namiskasta.  
+<img width="100" alt="image" src="https://github.com/user-attachments/assets/8a2e3495-e07c-4a89-8006-222a651e3bd1" />
+
 
 ***
 esim:  
