@@ -1,5 +1,3 @@
-# Jyrsitty PCB
-
 ## Gerber export asetukset (KiCAD)
 ### Gerber
 Jyrsintään tarvitaan mm. ylä- ja alapuolen kuparikerrokset (Top ja Bottom) sekä piirilevyn ääriviivat (Edge Cuts).
