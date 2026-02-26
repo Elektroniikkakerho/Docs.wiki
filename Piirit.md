@@ -1,6 +1,6 @@
 | Malli | Kotelointi | KPL |
 |:---| :---| :---| 
-| ATtiny 861A-SU | SOIC-20 | 100kpl |
+| ATtiny 861A-SU | SOIC-20 | 100 |
 |M74HC595B1|PDIP-16 |20|
 |MM74HC595N|PDIP-16|2|
 |NE555N|PDIP-8|49|
