@@ -21,4 +21,4 @@
   * [Vanhat tilaukset](https://github.com/Elektroniikkakerho/Docs/tree/master/tilauslistat)
 
 **How to:**
-* Jyrsitty PCB
+* [Jyrsitty PCB](https://github.com/Elektroniikkakerho/Docs/wiki/Jyrsitty-PCB)
