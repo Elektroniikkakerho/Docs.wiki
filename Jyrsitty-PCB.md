@@ -13,4 +13,5 @@ Nämä ovat varsinaiset reiät läpivientikomponentteja ja vioja (vias) varten.
 ### Output
 Kun olet generoinnut gerber- ja poratiedostot, output kansio pitäisi näyttää suunnilleen tältä.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/78ce453b-a77d-48c9-a399-4560618a3c68" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/b3da5181-d21c-4ee2-ac59-99205305043e" />
+
