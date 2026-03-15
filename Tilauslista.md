@@ -29,3 +29,11 @@ esim:
 ***
 * Buck Converter (tarkennetaan), x kpl, Artturi Väänänen on behalf of Paul Aprotim, projektityö ja yleinen varastotuote
 ***
+* Läpivientiniittejä, eri koilla (0.4mm - 1.0mm) + niittipressi.  
+  Vaikka fablabillä näitä on, tuli sanomista, että hankkikaa omat :D  
+  (Pitää tarkentaa vielä mitä niittejä ja pressi)
+
+* Ipaaa / Industolia
+
+  T. Zäni
+***
