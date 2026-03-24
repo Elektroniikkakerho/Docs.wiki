@@ -35,5 +35,7 @@ esim:
 
 * Ipaaa / Industolia
 
+* [ATMega 328PB-AU 32-TQFP](https://www.digikey.fi/fi/products/detail/microchip-technology/ATMEGA328PB-AU/5638812), vaikka 100kpl, spektri merkki projektiin ja yleiseen käyttöön.
+
   T. Zäni
 ***
