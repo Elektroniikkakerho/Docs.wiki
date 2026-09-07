@@ -38,19 +38,21 @@ esim:
 
   T. Zäni
 ***
-* [esp32-c6-mini-1](https://www.digikey.com/en/products/detail/espressif-systems/ESP32-C6-MINI-1-N4/17885796)
-* [USBLC6-2SC6](https://www.digikey.com/en/products/detail/shenzhen-slkormicro-semicon-co-ltd/USBLC6-2SC6/28143029)
-* USB-C 2.0 liitin, [esim](https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/UJ20-C-H-G-SMT-1-P16-TR/24818576)
-* [tps62162dsg](https://www.digikey.com/en/products/detail/texas-instruments/TPS62162DSGR/2833447)
-* [1N58HW-7-F](https://www.digikey.com/en/products/detail/diodes-incorporated/1N5819HW-7-F/814970)
+* [esp32-c6-mini-1](https://www.digikey.fi/fi/products/detail/espressif-systems/ESP32-C6-MINI-1-N4/17885796)
+* [USBLC6-2SC6](https://www.digikey.fi/fi/products/detail/shenzhen-slkormicro-semicon-co-ltd/USBLC6-2SC6/28143029)
+* USB-C 2.0 liitin, [esim](https://www.digikey.fi/fi/products/detail/same-sky-formerly-cui-devices/UJ20-C-H-G-SMT-1-P16-TR/24818576)
+* [tps62162dsg](https://www.digikey.fi/fi/products/detail/texas-instruments/tps62162dsgr/2833447)
+* [1N58HW-7-F](https://www.digikey.fi/fi/products/detail/diodes-incorporated/1N5819HW-7-F/814970)
 
-  vastuksia:
-* 2x 4.7k
-* 2x 5.1k
-* 2x 10k
-* 1x 100k
-joku isompi vastuslajitelma vois olla hyvä
-koko esim 0805, niin pystyy juottamaan myös käsin
+vastuksia:
+* 2x [4.7k](https://www.digikey.fi/fi/products/detail/yageo/RC0805JR-074K7L/728327)
+* 2x [5.1k](https://www.digikey.fi/fi/products/detail/yageo/RC0805JR-075K1L/728338)
+* 2x [10k](https://www.digikey.fi/fi/products/detail/yageo/RC0805JR-0710KL/728241)
+* 1x [100k](https://www.digikey.fi/fi/products/detail/yageo/RC0805JR-07100KL/728239)
 
-   Sisu Koskela, ilmanlaatumittari projektiin/yleiseen käyttöön
+Näitä vois tilata yleiseen käyttöön samalla enemmänkin,,,
+joku isompi vastuslajitelma vois olla hyvä, [esim](https://www.digikey.fi/fi/products/detail/lumimax-optoelectronic-technology/CR1206-0805KIT-120/25628289)
+koko 0805, niin pystyy juottamaan myös käsin
+
+Sisu Koskela, ilmanlaatumittari projektiin/yleiseen käyttöön
 ***
