@@ -52,6 +52,7 @@ vastuksia:
 
 Näitä vois tilata yleiseen käyttöön samalla enemmänkin,,,
 joku isompi vastuslajitelma vois olla hyvä, [esim](https://www.digikey.fi/fi/products/detail/lumimax-optoelectronic-technology/CR1206-0805KIT-120/25628289)
+
 koko 0805, niin pystyy juottamaan myös käsin
 
 Sisu Koskela, ilmanlaatumittari projektiin/yleiseen käyttöön
