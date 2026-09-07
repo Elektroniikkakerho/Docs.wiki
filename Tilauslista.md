@@ -50,10 +50,13 @@ vastuksia:
 * 2x [10k](https://www.digikey.fi/fi/products/detail/yageo/RC0805JR-0710KL/728241)
 * 1x [100k](https://www.digikey.fi/fi/products/detail/yageo/RC0805JR-07100KL/728239)
 
-Näitä vois tilata yleiseen käyttöön samalla enemmänkin,,,
-joku isompi vastuslajitelma vois olla hyvä, [esim](https://www.digikey.fi/fi/products/detail/lumimax-optoelectronic-technology/CR1206-0805KIT-120/25628289)
 
 koko 0805, niin pystyy juottamaan myös käsin
+
+joku isompi vastuslajitelma vois olla hyvä, [esim](https://www.digikey.fi/fi/products/detail/lumimax-optoelectronic-technology/CR1206-0805KIT-120/25628289)
+
+ESP-32:t aika monipuolisia, niitäkin voisi yleiseen käyttöön tilata enemmän. Myös noita USB-C portteja menee varmasti yleiseen käyttöön
+
 
 Sisu Koskela, ilmanlaatumittari projektiin/yleiseen käyttöön
 ***
