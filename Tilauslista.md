@@ -43,7 +43,7 @@ esim:
 * USB-C 2.0 liitin, [esim](https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/UJ20-C-H-G-SMT-1-P16-TR/24818576)
 * [tps62162dsg](https://www.digikey.com/en/products/detail/texas-instruments/TPS62162DSGR/2833447)
 * [1N58HW-7-F](https://www.digikey.com/en/products/detail/diodes-incorporated/1N5819HW-7-F/814970)
-vastuksia:
+   vastuksia:
 * 2x 4.7k
 * 2x 5.1k
 * 2x 10k
