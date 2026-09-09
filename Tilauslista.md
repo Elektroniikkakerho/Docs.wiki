@@ -53,7 +53,7 @@ vastuksia:
 
 koko 0805, niin pystyy juottamaan myös käsin
 
-joku isompi vastuslajitelma vois olla hyvä, [esim](https://www.digikey.fi/fi/products/detail/lumimax-optoelectronic-technology/CR1206-0805KIT-120/25628289), [esim2](https://www.digikey.fi/fi/products/detail/susumu/RG2012PD-KIT-FILE/5972646), [esim3](https://www.digikey.fi/fi/products/detail/aidetek/R08E24-100/16909567) [esim4](https://www.digikey.fi/fi/products/detail/panasonic-industry/CR4A-KIT/251432)
+joku isompi vastuslajitelma näiden sijasta voisi olla hyvä, [esim](https://www.digikey.fi/fi/products/detail/lumimax-optoelectronic-technology/CR1206-0805KIT-120/25628289), [esim2](https://www.digikey.fi/fi/products/detail/susumu/RG2012PD-KIT-FILE/5972646), [esim3](https://www.digikey.fi/fi/products/detail/aidetek/R08E24-100/16909567), [esim4](https://www.digikey.fi/fi/products/detail/panasonic-industry/CR4A-KIT/251432)
 
 ESP-32:t aika monipuolisia, niitäkin voisi yleiseen käyttöön tilata enemmän. Myös noita USB-C portteja menee varmasti yleiseen käyttöön
 
