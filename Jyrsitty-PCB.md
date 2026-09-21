@@ -1,4 +1,23 @@
 ## Gerber export asetukset (KiCAD)
+### Näitä voisit käyttää kun suunnittelet levyjä:
+* **Vetojen leveys**
+
+     0.2mm onnistuu, mutta voivat herkästi delaminoitua ja riippuen kuinka huonosti säädät jyrsintä, saattaa tehdä vedoista hyvin ohkasia < 0.2mm.  
+      0.4mm, kestää paremmin. Ja ehkäisee sen että vedoista tulee liian ohuita.
+
+* **Clearance** 
+
+     hyvä olla esimerkiksi 0.4mm.
+
+* **Viat**  
+
+    Jos suunnittelen levyn jossa on vioja, niin jyrsin tekee ainoastaan reikiä, eli vetoja eri keroksilla voidut yhdistää manuaalisesti.  
+    Esim. Johdon pätkillä tai läpivienti niiteillä.
+    Jos käytät niittejä niin reikien pitää olla isommat mitä niittien spekseissä lukee. Esim 0.8mm niiteille kannattaa olla ~1.0mm tai 1.1mm reiät.
+
+    
+  
+
 ### Gerber
 Jyrsintään tarvitaan mm. ylä- ja alapuolen kuparikerrokset (Top ja Bottom) sekä piirilevyn ääriviivat (Edge Cuts).
 
