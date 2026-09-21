@@ -3,7 +3,7 @@
 * **Vetojen leveys**
 
      0.2mm onnistuu, mutta voivat herkästi delaminoitua ja riippuen kuinka huonosti säädät jyrsintä, saattaa tehdä vedoista hyvin ohkasia < 0.2mm.  
-      0.4mm, kestää paremmin. Ja ehkäisee sen että vedoista tulee liian ohuita.
+      0.4mm, kestää paremmin. Ja ehkäisee sen ettei vedoista tule liian ohuita.
 
 * **Clearance** 
 
