@@ -1,7 +1,9 @@
 | MCU | Kotelointi | KPL |
 |:---| :---| :---| 
 | ATtiny 861A-SU | SOIC-20 | 100 |
-|ATTINY85||4|
+|ATtiny 85||4|
+|Atmega 328PB-AU| 32TQFP (7x7 )|10|
+|ESP32 c6 mini-1-n4 ||5|
 
 | 74HC | Kotelointi | KPL |
 |:---| :---| :---| 
@@ -11,7 +13,7 @@
 |74HC00N|PDIP-14|51|
 |74HC04N|PDIP-14|7|
 |74HC74N|PDIP-14|43|
-|74HC****||60|
+|74HC????||60|
 |74HC14D|SOIC-14|3|
 |74HC42N|PDIP-16|10|
 
