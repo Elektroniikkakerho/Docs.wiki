@@ -4,6 +4,7 @@
 |ATtiny 85||4|
 |Atmega 328PB-AU| 32TQFP (7x7 )|10|
 |ESP32 c6 mini-1-n4 ||5|
+|Raspberry Pi Pico 4 ||2|
 
 | 74HC | Kotelointi | KPL |
 |:---| :---| :---| 
