@@ -1,9 +1,11 @@
 | MCU | Kotelointi | KPL |
 |:---| :---| :---| 
 | ATtiny 861A | SOIC-20 | 100 |
-|ATtiny 85||4|
+| ATtiny 2313 | DIP-20 | 2 |
+|ATtiny 85|DIP-8|8|
 |Atmega 328PB| 32TQFP (7x7 )|4|
-|ESP32 c6 mini-1-n4 ||5|
+|Atmega 328P| DIP-28|1|
+|ESP32 c6 mini-1-n4 |-|5|
 
 | 74HC | Kotelointi | KPL |
 |:---| :---| :---| 
@@ -24,7 +26,7 @@
 | RAM | Kotelointi | Koko | KPL |
 |:---| :---| :---| :---|
 |TMS4256-10NL| DIP-16| 256K | 15 |
-|HY53C256LS|DIP-16|256K|15|
+|HY53C256LS|DIP-16|256K|25|
 |V53C256P80L|DIP-16|256K|10|
 |MN416P-12A|DIP-16|64K|3|
 |AM27C512-150DC|DIP-28|512K|3|
@@ -38,11 +40,6 @@
 |LM3914|DIP-18|25|
 |LM376|PDIP-8|41|
 |THAT1510|DIP-8|8|
-|MN4164P-12A|DIP-16|3|
-|HY53C256LS-10||25|
-|TMS4256-10NL|DIP-16|19|
-|V53C256P80L|DIP-16|12|
-|AM27C512-150DC||4|
 |MAX333EWP|SOIC-20|500|
 |MAX232CPE|DIP-16|10|
 |LM358N|DIP-8|15|
