@@ -1,5 +1,5 @@
 | MCU | Kotelointi | KPL |
-|:---| :---| :---| 
+|:---|:---|---:| 
 | ATtiny 861A | SOIC-20 | 100 |
 | ATtiny 2313 | DIP-20 | 2 |
 |ATtiny 85|DIP-8|8|
@@ -7,34 +7,41 @@
 |Atmega 328P| DIP-28|1|
 |ESP32 c6 mini-1-n4 |-|5|
 
-| 74HC | Kotelointi | KPL |
-|:---| :---| :---| 
-|74HC595|DIP-16 |20|
-|74HC151|DIP-16|30|
-|74HC191|DIP-16|30|
-|74HC165|DIP-16|15|
-|74HC154|DIP-24|20|
-|74HC245|SOIC-20|30|
-|74HC14|DIP-14|11|
-|74HC14|TSSOP-14|3|
-|74HC00|DIP-14|51|
-|74HC04|DIP-14|7|
-|74HC74|DIP-14|43|
-|74HC42|DIP-16|10|
+| 7400 | Typ. | Kotelointi | KPL |
+|:---| :---| :---| ---:| 
+|74x595|HC|DIP-16 |20|
+|74x151|HC|DIP-16|30|
+|74x191|HC|DIP-16|30|
+|74x165|HC|DIP-16|15|
+|74x154|HC|DIP-24|20|
+|74x245|HC|SOIC-20|30|
+|74x14|HC|DIP-14|11|
+|74x14|HC|TSSOP-14|3|
+|74x00|HC|DIP-14|51|
+|74x04|HC|DIP-14|7|
+|74x74|HC|DIP-14|43|
+|74x42|HC|DIP-16|10|
+|74x244|ABT|SOIC-20|15|
+|74x05|LS|DIP-14|20|
 
 | RAM | Kotelointi | Koko | KPL |
-|:---| :---| :---| :---|
+|:---| :---| :---| ---:|
 |TMS4256-10NL| DIP-16| 256K | 15 |
 |HY53C256LS|DIP-16|256K|25|
 |V53C256P80L|DIP-16|256K|10|
 |MN416P-12A|DIP-16|64K|3|
 |AM27C512-150DC|DIP-28|512K|3|
 
+| Audio + Vahvistimet | Kotelointi | KPL |
+|:---| :---| ---:| 
+|THAT1510|DIP-8|8|
+|LM358N|DIP-8|15|
+|TDA7050|TSSOP-8|25|
+|TDA7088T|TSSOP-16|20|
+
 | Muut | Kotelointi | KPL |
-|:---| :---| :---| 
+|:---| :---| ---:| 
 |555|DIP-8|49|
-|74ABT244|SOIC-20|15|
-|74LS05|DIP-14|20|
 |LM3915|DIP-18|37|
 |LM3914|DIP-18|25|
 |LM376|PDIP-8|41|
