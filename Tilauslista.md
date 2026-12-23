@@ -23,4 +23,5 @@ esim:
 ***
 * Sähköteippi (LINKKI TULOSSA), 10 kpl, Artturi Väänänen, yleiseen käyttöön
 ***
-
+* TFT Näyttö, 1 kpl, Emmi Takalo / Artturi Väänänen, Haalarinäyttö-projekti
+***
