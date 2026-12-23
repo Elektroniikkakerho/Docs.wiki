@@ -20,3 +20,7 @@ esim:
 * [SPU0410HR5H-PB](https://www.digikey.fi/product-detail/en/knowles/SPU0410HR5H-PB/423-1138-2-ND/2242378), 0 kpl, Petri Lukkarinen, Joku hieno esimerkkiprojekti
 ***
 
+***
+Sähköteippi (LINKKI TULOSSA), 10 kpl, Artturi Väänänen, yleiseen käyttöön
+***
+
