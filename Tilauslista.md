@@ -21,6 +21,6 @@ esim:
 ***
 
 ***
-Sähköteippi (LINKKI TULOSSA), 10 kpl, Artturi Väänänen, yleiseen käyttöön
+* Sähköteippi (LINKKI TULOSSA), 10 kpl, Artturi Väänänen, yleiseen käyttöön
 ***
 
